@@ -26,11 +26,19 @@
 
 | Project | What it does | Stack | Latest Release |
 | :--- | :--- | :--- | :--- |
-| **[champy_pc](https://github.com/dizofdx/champy_pc)** | Native Windows VPN client with Xray-core, Wintun TUN, and Material 3 / Liquid Glass UI — no WebView2 or Electron | `Rust` · `egui` · `Win32` | [`v0.1.0`](https://github.com/dizofdx/champy_pc/releases/tag/v0.1.0) |
+| **[champy_pc](https://github.com/dizofdx/champy_pc)** | Native Windows VPN client with Xray-core, Wintun TUN, and Material 3 / Liquid Glass UI — no WebView2 or Electron | `Rust` · `egui` · `Win32` | [`v0.2.0`](https://github.com/dizofdx/champy_pc/releases/tag/v0.2.0) |
 | **[AsciiLiveWallpaper](https://github.com/dizofdx/AsciiLiveWallpaper)** | GPU-accelerated ASCII live wallpaper for Android with 10 3D scenes, photo/video input, and real-time audio visualizer | `Kotlin` · `GLSL` · `Compose` | [`v1.2.0`](https://github.com/dizofdx/AsciiLiveWallpaper/releases/tag/v1.2.0) |
 | **[dex](https://github.com/dizofdx/dex)** | Samsung DeX-style desktop workflow for Galaxy A55 (One UI / Android 16) via `scrcpy` virtual display & HEVC | `Batch` · `PowerShell` · `scrcpy` | — |
 | **[champy](https://github.com/dizofdx/champy)** | Custom fork of [Chumpy](https://github.com/ChumpyXray/Chumpy) (Android Xray client) with adaptive widgets, flat `#DIR` list, Wi-Fi/cellular auto-switch & QS tile fixes | `Kotlin` · `Xray-core` | [`v0.11.316-custom.1`](https://github.com/dizofdx/champy/releases/tag/v0.11.316-custom.1) |
 | **[mia-assistant](https://github.com/dizofdx/mia-assistant)** | Offline-first Windows AI voice assistant & Telegram bot with Whisper, Silero TTS, Ollama/DeepSeek, and FastAPI web panel ([pages](https://dizofdx.github.io/mia-assistant/gh-pages/)) | `Python` · `FastAPI` · `Ollama` | — |
+
+<p align="center">
+  <a href="https://github.com/dizofdx/champy_pc"><img src="https://raw.githubusercontent.com/dizofdx/champy_pc/main/docs/screenshots/desktop-sidebar.png" alt="champy_pc desktop UI" height="240"></a>
+  &nbsp;
+  <a href="https://github.com/dizofdx/AsciiLiveWallpaper"><img src="https://raw.githubusercontent.com/dizofdx/AsciiLiveWallpaper/main/docs/screenshots/scenes-3d-preview.gif" alt="AsciiLiveWallpaper 3D scenes" height="240"></a>
+  &nbsp;
+  <a href="https://github.com/dizofdx/AsciiLiveWallpaper"><img src="https://raw.githubusercontent.com/dizofdx/AsciiLiveWallpaper/main/docs/screenshots/homescreen-live.gif" alt="AsciiLiveWallpaper live homescreen" height="240"></a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
