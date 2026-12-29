@@ -4,9 +4,23 @@
   <img alt="dizofdx — Native desktop and Android software" src="./assets/header-light.svg" width="100%">
 </picture>
 
-I build lightweight, native tools for Windows and Android — focused on clean interfaces, low resource usage, and predictable behavior without unnecessary runtime bloat.
+<table>
+  <tr>
+    <td width="136" align="center" valign="middle">
+      <img src="./assets/yuno-avatar.gif" width="120" height="120" alt="dizofdx animated avatar" />
+    </td>
+    <td valign="middle">
+      I build lightweight, native tools for Windows and Android — focused on clean interfaces, low resource usage, and predictable behavior without unnecessary runtime bloat.<br><br>
+      <strong>Core stack:</strong> <code>Rust</code> · <code>Kotlin</code> · <code>Python</code> · <code>GLSL</code> · <code>Win32 / Wintun</code> · <code>Jetpack Compose</code> · <code>OpenGL ES 3.0</code> · <code>Xray-core</code>
+    </td>
+  </tr>
+</table>
 
-**Core stack:** `Rust` · `Kotlin` · `Python` · `GLSL` · `Win32 / Wintun` · `Jetpack Compose` · `OpenGL ES 3.0` · `Xray-core`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+  <img alt="" src="./assets/divider-light.svg" width="100%" height="8">
+</picture>
 
 ## Featured Projects
 
@@ -18,23 +32,18 @@ I build lightweight, native tools for Windows and Android — focused on clean i
 | **[champy](https://github.com/dizofdx/champy)** | Custom fork of [Chumpy](https://github.com/ChumpyXray/Chumpy) (Android Xray client) with adaptive widgets, flat `#DIR` list, Wi-Fi/cellular auto-switch & QS tile fixes | `Kotlin` · `Xray-core` | [`v0.11.316-custom.1`](https://github.com/dizofdx/champy/releases/tag/v0.11.316-custom.1) |
 | **[mia-assistant](https://github.com/dizofdx/mia-assistant)** | Offline-first Windows AI voice assistant & Telegram bot with Whisper, Silero TTS, Ollama/DeepSeek, and FastAPI web panel ([pages](https://dizofdx.github.io/mia-assistant/gh-pages/)) | `Python` · `FastAPI` · `Ollama` | — |
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+  <img alt="" src="./assets/divider-light.svg" width="100%" height="8">
+</picture>
+
 ## Latest Releases & Activity
 
 <!-- RELEASES:START -->
 - [champy_pc `v0.1.0`](https://github.com/dizofdx/champy_pc/releases/tag/v0.1.0) — `2026-12-29` · Native Rust Windows VPN client (Xray-core, Wintun TUN, Material 3 / Liquid Glass) — no WebView2
-- [champy `v0.11.316-custom.1`](https://github.com/dizofdx/champy/releases/tag/v0.11.316-custom.1) — `2026-12-28` · Custom Chumpy (Xray Android VPN) fork with adaptive 2x1/4x1/4x2 widgets, flat #DIR list, Wi-Fi/cellular auto-switch & Q…
+- [champy `v0.11.316-custom.1`](https://github.com/dizofdx/champy/releases/tag/v0.11.316-custom.1) — `2026-12-28` · Custom Chumpy (Xray Android VPN) fork with adaptive 2x1/4x1/4x2 widgets, flat #DIR list, Wi-Fi/cellular auto-switch & QS tile fixes
 - [AsciiLiveWallpaper `v1.2.0`](https://github.com/dizofdx/AsciiLiveWallpaper/releases/tag/v1.2.0) — `2026-12-01` · GPU-accelerated ASCII live wallpaper for Android (OpenGL ES 3.0 GLSL, 10 3D scenes, photo/video & audio visualizer)
-
-<details>
-<summary>Recent repository updates</summary>
-
-- [`2026-12-29`] [champy_pc](https://github.com/dizofdx/champy_pc) — Native Rust Windows VPN client (Xray-core, Wintun TUN, Material 3 / Liquid Glass) — no WebView2
-- [`2026-12-28`] [champy](https://github.com/dizofdx/champy) — Custom Chumpy (Xray Android VPN) fork with adaptive 2x1/4x1/4x2 widgets, flat #DIR list, Wi-Fi/cellular auto-switch & Q…
-- [`2026-12-01`] [AsciiLiveWallpaper](https://github.com/dizofdx/AsciiLiveWallpaper) — GPU-accelerated ASCII live wallpaper for Android (OpenGL ES 3.0 GLSL, 10 3D scenes, photo/video & audio visualizer)
-- [`2026-10-13`] [mia-assistant](https://github.com/dizofdx/mia-assistant) — Offline-first Windows AI voice assistant & Telegram bot (Whisper, Silero TTS, Ollama/DeepSeek, FastAPI web panel)
-- [`2026-10-12`] [dex](https://github.com/dizofdx/dex) — Samsung DeX-like desktop for Galaxy A55 (One UI / Android 16) via scrcpy virtual display & HEVC
-
-</details>
 <!-- RELEASES:END -->
 
 <details>
