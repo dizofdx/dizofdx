@@ -21,9 +21,20 @@ I build lightweight, native tools for Windows and Android — focused on clean i
 ## Latest Releases & Activity
 
 <!-- RELEASES:START -->
-- [champy_pc `v0.1.0`](https://github.com/dizofdx/champy_pc/releases/tag/v0.1.0) — `2026-12-29` · Native Rust Windows VPN client (Xray-core, Wintun TUN, Material 3 Expressive Bento UI) inspired by champy
-- [champy `v0.11.316-custom.1`](https://github.com/dizofdx/champy/releases/tag/v0.11.316-custom.1) — `2026-12-28` · Custom Chumpy (Xray Android VPN) fork with adaptive 2x1/4x1/4x2 widgets, flat #DIR list, Wi-Fi/cellular auto-switch & QS tile fixes
+- [champy_pc `v0.1.0`](https://github.com/dizofdx/champy_pc/releases/tag/v0.1.0) — `2026-12-29` · Native Rust Windows VPN client (Xray-core, Wintun TUN, Material 3 / Liquid Glass) — no WebView2
+- [champy `v0.11.316-custom.1`](https://github.com/dizofdx/champy/releases/tag/v0.11.316-custom.1) — `2026-12-28` · Custom Chumpy (Xray Android VPN) fork with adaptive 2x1/4x1/4x2 widgets, flat #DIR list, Wi-Fi/cellular auto-switch & Q…
 - [AsciiLiveWallpaper `v1.2.0`](https://github.com/dizofdx/AsciiLiveWallpaper/releases/tag/v1.2.0) — `2026-12-01` · GPU-accelerated ASCII live wallpaper for Android (OpenGL ES 3.0 GLSL, 10 3D scenes, photo/video & audio visualizer)
+
+<details>
+<summary>Recent repository updates</summary>
+
+- [`2026-12-29`] [champy_pc](https://github.com/dizofdx/champy_pc) — Native Rust Windows VPN client (Xray-core, Wintun TUN, Material 3 / Liquid Glass) — no WebView2
+- [`2026-12-28`] [champy](https://github.com/dizofdx/champy) — Custom Chumpy (Xray Android VPN) fork with adaptive 2x1/4x1/4x2 widgets, flat #DIR list, Wi-Fi/cellular auto-switch & Q…
+- [`2026-12-01`] [AsciiLiveWallpaper](https://github.com/dizofdx/AsciiLiveWallpaper) — GPU-accelerated ASCII live wallpaper for Android (OpenGL ES 3.0 GLSL, 10 3D scenes, photo/video & audio visualizer)
+- [`2026-10-13`] [mia-assistant](https://github.com/dizofdx/mia-assistant) — Offline-first Windows AI voice assistant & Telegram bot (Whisper, Silero TTS, Ollama/DeepSeek, FastAPI web panel)
+- [`2026-10-12`] [dex](https://github.com/dizofdx/dex) — Samsung DeX-like desktop for Galaxy A55 (One UI / Android 16) via scrcpy virtual display & HEVC
+
+</details>
 <!-- RELEASES:END -->
 
 <details>
