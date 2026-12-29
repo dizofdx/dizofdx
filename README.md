@@ -60,6 +60,8 @@
 - [`2026-12-29`] [dex](https://github.com/dizofdx/dex) — Samsung DeX-like desktop for Galaxy A55 (One UI / Android 16) via scrcpy virtual display & HEVC
 - [`2026-12-29`] [champy_pc](https://github.com/dizofdx/champy_pc) — Native Rust Windows VPN client (Xray-core, Wintun TUN, Material 3 / Liquid Glass) — no WebView2
 - [`2026-12-29`] [champy](https://github.com/dizofdx/champy) — Custom Chumpy (Xray Android VPN) fork with adaptive 2x1/4x1/4x2 widgets, flat #DIR list, Wi-Fi/cellular auto-switch & Q…
+- [`2026-12-29`] [awesome-proxy](https://github.com/dizofdx/awesome-proxy)
+- [`2026-12-29`] [Awesome-Ollama](https://github.com/dizofdx/Awesome-Ollama) — An opinionated list of awesome Ollama web and desktop uis, frameworks, libraries, software and resources.
 - [`2026-12-29`] [AsciiLiveWallpaper](https://github.com/dizofdx/AsciiLiveWallpaper) — GPU-accelerated ASCII live wallpaper for Android (OpenGL ES 3.0 GLSL, 10 3D scenes, photo/video & audio visualizer)
 
 </details>
